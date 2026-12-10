@@ -1,1 +1,20 @@
-{}
+{
+    "work": {
+        "chrome": {
+            "Default": ["https://claude.ai/new", "https://github.com/agricompsciers", "https://gemini.google.com/"],
+            "Profile 3": ["https://web.whatsapp.com/", "https://class.ipb.ac.id/"]
+        },
+        "apps": [
+            {
+                "path": "%LOCALAPPDATA%/Programs/Microsoft VS Code/Code.exe",
+                "args": ["C:/Users/you/projects/modeswitch-app"]
+            }
+        ]
+    },
+    "relax": {
+        "chrome": {
+            "Profile 2": ["https://youtube.com"]
+        },
+        "apps": []
+    }
+}
